@@ -113,7 +113,7 @@
         }
 
         .s_menu_title {
-            background-color: var(--dark-tamo-bg-title);
+            background-color: var(--dark-tamo-bg-title) !important;
         }
 
         .s_menu_title.icon_mobile {
@@ -132,7 +132,7 @@
         }
 
         #top_section .col-md-14 div, #header_section .col-md-14 div, #session_section .col-md-14 div, #footer_section .col-md-14 div {
-            background-color: var(--dark-tamo-bg-footer);
+            background-color: var(--dark-tamo-bg-footer) !important;
         }
 
         .border-all td, .border-all th {
@@ -367,8 +367,8 @@
         }
     }
 
-    document.head.appendChild(cstyle);
-    document.head.appendChild(style);
+    document.documentElement.appendChild(cstyle);
+    document.documentElement.appendChild(style);
 
     // extras
 

@@ -42,11 +42,11 @@
     const style = document.createElement("style");
     style.textContent = `
         html {
-            background-color: var(--dark-tamo-bg-out);
+            background-color: var(--dark-tamo-bg-out) !important;
         }
 
         html > body {
-            background-color: var(--dark-tamo-bg-out);
+            background-color: var(--dark-tamo-bg-out) !important;
         }
 
         * {
@@ -54,7 +54,7 @@
         }
 
         #c_main, #s_menu, .full_height_col  {
-            background-color: var(--dark-tamo-bg-main);
+            background-color: var(--dark-tamo-bg-main) !important;
         }
 
         .fad.fa-check-circle::after, .fa-check-circle::before {
@@ -62,7 +62,7 @@
         }
 
         .container {
-            background-color: var(--dark-tamo-bg-border);
+            background-color: var(--dark-tamo-bg-border) !important;
         }
 
         .more_details div {

@@ -159,9 +159,11 @@
             background: linear-gradient(to right,#1b1a1a 0%,#093e4e 50%,#3aa59c 100%)
         }
 
+        /*
         .header-box > div > div {
             border-left: 1px solid #242424 !important;
         }
+        */
 
         .header-box * {
             color: var(--dark-tamo-blue-selected) !important;
@@ -274,6 +276,10 @@
 
         .collapsible .section_header:hover {
           background-color: var(--dark-tamo-bg-light-hover) !important;
+        }
+
+        .c_select_options_item > .icon_red {
+          color: #d8333e !important
         }
 
 

@@ -229,7 +229,7 @@
 
         td {
           border-color: var(--dark-tamo-bg-light) !important;
-          color: var(--dark-tamo-bg-lighter) !important;
+          color: var(--dark-tamo-text-white) !important;
         }
 
         .flex.mt-8.mr-8 div div div:first-child {
@@ -350,6 +350,41 @@
      "EgzaminuVertinimai": `
         .attention_message {
             background-color: var(--dark-tamo-bg-light) !important;
+        }
+     `,
+     "MokinioDienynas": `
+        .dienynas thead td {
+            background-color: var(--dark-tamo-bg-border) !important;
+        }
+
+        .dienynas tbody td {
+            background-color: var(--dark-tamo-bg-footer) !important;
+        }
+
+        .dienynas .weekend {
+            background-color: var(--dark-tamo-bg-light-hover) !important;
+        }
+     `,
+     "Atsiskaitymai": `
+        #atsiskaitymai thead th {
+            background-color: var(--dark-tamo-bg-border) !important;
+            color: var(--dark-tamo-text-white) !important;
+        }
+
+        #atsiskaitymai tbody .fixed-column {
+            background-color: var(--dark-tamo-bg-border) !important;
+        }
+
+        #atsiskaitymai tbody td {
+            background-color: var(--dark-tamo-bg-footer) !important;
+        }
+
+        #atsiskaitymai tbody .highlighted-cell {
+            background-color: #60000099 !important;
+        }
+
+        #atsiskaitymai .weekend {
+            background-color: var(--dark-tamo-bg-light-hover) !important;
         }
      `
     }

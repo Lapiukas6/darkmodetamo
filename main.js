@@ -307,6 +307,14 @@
         .col_left {
             display: none;
         }
+
+        a {
+            color: var(--dark-tamo-blue);   
+        }
+
+        a:hover {
+            color: var(--dark-tamo-blue-selected);
+        }
      `,
      "AtostoguDatos": `
         #c_main .td div {
